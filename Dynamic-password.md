@@ -1,3 +1,5 @@
+Handling authentication with dynamic password
+
 ```javascript
 const getDateStr = () => {
   const todayDate = new Date();
