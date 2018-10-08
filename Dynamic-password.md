@@ -1,6 +1,13 @@
 Handling authentication with dynamic password
 
 ```javascript
+const {
+  USER_NAME,
+  USER_PASSW
+} = process.env;
+
+// ...
+
 const getDateStr = () => {
   const todayDate = new Date();
   let m = (todayDate.getMonth() + 1).toString();
@@ -14,7 +21,9 @@ const getDateStr = () => {
 const basic = auth.basic({
         realm: "Private Area"
     }, (username, password, callback) => {
-        callback(username === process.env.USER_NAME && password === process.env.USER_PASSW + _dateStr);
+        callback(username === USER_NAME && password === USER_PASSW + _dateStr);
     }
 );
 ```
+
+Then every time customer is requested to enter his password he should enter also the required dynamic parameter to the password.
