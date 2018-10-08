@@ -26,4 +26,4 @@ const basic = auth.basic({
 );
 ```
 
-Then every time customer is requested to enter his password he should enter also the required dynamic parameter to the password.
+Then every time user is requested to enter his password the user should enter also the required dynamic parameter to the password.
